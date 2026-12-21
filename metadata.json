@@ -1,0 +1,6 @@
+{
+  "name": "বাড়ির বাজার হিসাব",
+  "description": "বাড়ির বাজার অনলাইন শপ ও হাসান স্টেশনারী এন্ড লাইব্রেরীর দৈনন্দিন হিসাব, ডেলিভারি চার্জ ও এক-ক্লিক ব্যাকআপ/রিস্টোর অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

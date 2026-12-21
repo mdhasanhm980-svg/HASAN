@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">বাড়ির বাজার হিসাব</string>
+    <string name="shop_full_name">বাড়ির বাজার অনলাইন শপ ও হাসান স্টেশনারী এন্ড লাইব্রেরী</string>
+    <string name="shop_short_name">বাড়ির বাজার ও হাসান স্টেশনারী</string>
+    <string name="shop_address">রান্ধুনীবাড়ী বাজার, বেলকুচি, সিরাজগঞ্জ</string>
+    <string name="shop_proprietor">মোঃ আলী হাসান</string>
+    <string name="shop_phone_primary">01360014214</string>
+    <string name="shop_phone_alt">01849292500</string>
+    <string name="shop_facebook">বাড়ির বাজার অনলাইন শপ</string>
+    <string name="nav_home">হিসাব</string>
+    <string name="nav_delivery">ডেলিভারি</string>
+    <string name="nav_due">বাকি</string>
+    <string name="nav_backup">ব্যাকআপ</string>
+    <string name="cd_shop_banner">বাড়ির বাজার ও হাসান স্টেশনারী ব্যানার</string>
+    <string name="cd_delivery_banner">হোম ডেলিভারি ব্যানার</string>
+    <string name="cd_add_entry">নতুন এন্ট্রি যোগ করুন</string>
+    <string name="cd_call">কল করুন</string>
+    <string name="cd_whatsapp">হোয়াটসঅ্যাপে যোগাযোগ করুন</string>
+    <string name="cd_share">শেয়ার করুন</string>
+    <string name="cd_delete">মুছে ফেলুন</string>
+    <string name="cd_edit">সম্পাদনা করুন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_search">খুঁজুন</string>
+    <string name="cd_clear">পরিষ্কার করুন</string>
+</resources>
